@@ -34,13 +34,13 @@ export const education = [
   {
     degree: "Bachelor of Information Management (BIM)",
     institution: "Gupteshor Mahadev Multiple Campus",
-    location: "Kathmandu, Nepal",
+    location: "Pokhara, Nepal",
     period: "2019 — 2024"
   },
   {
     degree: "Higher Secondary Level (+2)",
     institution: "Janapriya Multiple Campus",
-    location: "Kathmandu, Nepal",
+    location: "Pokhara, Nepal",
     period: "2017 — 2019"
   }
 ];
